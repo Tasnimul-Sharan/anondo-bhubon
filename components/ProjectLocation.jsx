@@ -39,8 +39,7 @@ export default function ProjectLocation() {
               </div>
             </div>
           </div>
-
-          {/* Get Direction Button */}
+          
           <a
             href={mapLink}
             target="_blank"
@@ -60,7 +59,6 @@ export default function ProjectLocation() {
             allowFullScreen
           />
 
-          {/* Bottom Gradient */}
           <div className="pointer-events-none absolute inset-x-4 bottom-4 h-24 rounded-b-[2rem] bg-gradient-to-t from-black/20 to-transparent" />
         </div>
       </div>
