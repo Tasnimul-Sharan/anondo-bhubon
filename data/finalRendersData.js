@@ -339,18 +339,18 @@ export const finalRenderImages = [
     "Exclusive Sector Township Aerial Overview",
   ),
   createRender(
-    "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE VILLAS MOSQUE CANAL VIEW.jpg",
-    "Residences & Waterfront",
-    "Exclusive Sector Villas, Mosque & Canal View",
+    "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE COMMUNITY HUB SPORTS FIELD LAKE.jpg",
+    "Community & Sports",
+    "Exclusive Sector Community Hub, Sports Field & Lake",
   ),
-  createRender(
-    "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE 1 BLOCK D.jpg",
-    "Masterplan",
-    "Exclusive Sector Block D Plan",
-  ),
-  createRender(
-    "/anondo bhubon New/PREMIUM 1/PREMIUM 1 CENTER.jpg",
-    "Masterplan",
-    "Premium Sector Central Plan",
-  ),
+  // createRender(
+  //   "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE 1 BLOCK D.jpg",
+  //   "Masterplan",
+  //   "Exclusive Sector Block D Plan",
+  // ),
+  // createRender(
+  //   "/anondo bhubon New/PREMIUM 1/PREMIUM 1 CENTER.jpg",
+  //   "Masterplan",
+  //   "Premium Sector Central Plan",
+  // ),
 ];
