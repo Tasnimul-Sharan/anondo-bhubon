@@ -34,15 +34,12 @@ export default function AboutSection() {
 
   <div className="absolute right-8 top-40 h-[160px] w-[160px] rounded-full border border-[#F48220]/10" />
 
-  {/* Subtle Dot Pattern */}
   <div className="absolute bottom-[10%] left-[5%] h-[220px] w-[220px] opacity-40 [background-image:radial-gradient(rgba(44,58,131,0.16)_1px,transparent_1px)] [background-size:18px_18px]" />
 
-  {/* Minimal Accent Lines */}
   <div className="absolute left-[7%] top-0 h-28 w-px bg-[#F48220]/20" />
 
   <div className="absolute bottom-0 right-[9%] h-32 w-px bg-[#2C3A83]/10" />
 
-  {/* Large Background Word */}
   <div className="absolute -bottom-8 right-4 select-none text-[110px] font-black uppercase leading-none tracking-[-0.08em] text-[#2C3A83]/[0.025] sm:text-[170px] lg:text-[240px]">
     About
   </div>
@@ -67,8 +64,6 @@ export default function AboutSection() {
             <p className="mt-6 max-w-2xl text-base font-medium leading-8 text-[#4A5063] sm:text-[17px] sm:leading-9">
               {aboutContent.lead}
             </p>
-
-            {/* Corporate Statement */}
             <div className="relative mt-8 overflow-hidden border border-[#2C3A83]/10 bg-white p-6 shadow-[0_14px_40px_rgba(27,35,75,0.07)] sm:p-7">
               <div className="absolute bottom-0 left-0 top-0 w-1 bg-[#F48220]" />
 
@@ -82,8 +77,6 @@ export default function AboutSection() {
                 </p>
               </div>
             </div>
-
-            {/* Pillars */}
             <div className="mt-8 divide-y divide-[#2C3A83]/10 border border-[#2C3A83]/12 border-l-[3px] border-l-[#F48220] bg-white shadow-[0_14px_40px_rgba(27,35,75,0.06)]">
               {pillars.map((pillar, index) => (
                 <article
@@ -109,10 +102,7 @@ export default function AboutSection() {
               ))}
             </div>
           </div>
-
-          {/* Visual Area */}
           <div>
-            {/* Single Featured Image */}
             <div className="group overflow-hidden border border-[#2C3A83]/12 bg-white p-3 shadow-[0_18px_50px_rgba(27,35,75,0.08)]">
               <div className="relative overflow-hidden">
                 <FramedImage
@@ -145,8 +135,6 @@ export default function AboutSection() {
                 </div>
               </div>
             </div>
-
-            {/* Everyday Life Card */}
             <div className="mt-6 overflow-hidden border border-[#2C3A83]/12 bg-white shadow-[0_16px_50px_rgba(27,35,75,0.06)]">
               <div className="flex flex-col gap-5 border-b border-[#2C3A83]/10 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
                 <div>
