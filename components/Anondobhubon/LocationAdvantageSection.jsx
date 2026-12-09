@@ -11,7 +11,6 @@ export default function LocationAdvantageSection() {
       id="location"
       className="relative isolate overflow-hidden bg-[#F4F2ED] py-20 sm:py-24 lg:py-32"
     >
-      {/* Premium Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#F8F6F1_0%,#FFFFFF_48%,#EEF0F7_100%)]" />
 
@@ -31,7 +30,6 @@ export default function LocationAdvantageSection() {
       </div>
 
       <div className="site-shell relative z-10">
-        {/* Section Header */}
         <div className="mb-12 grid gap-7 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -52,11 +50,8 @@ export default function LocationAdvantageSection() {
           </p>
         </div>
 
-        {/* Main Layout */}
         <div className="grid gap-7 lg:grid-cols-[0.86fr_1.14fr] lg:items-stretch">
-          {/* Left Information Panel */}
           <div className="relative overflow-hidden bg-[#202D72] p-7 text-white shadow-[0_30px_90px_rgba(30,39,91,0.24)] sm:p-9 lg:p-10 xl:p-12">
-            {/* Decorative Elements */}
             <div className="pointer-events-none absolute inset-0">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:54px_54px]" />
 
@@ -88,7 +83,6 @@ export default function LocationAdvantageSection() {
                 {content.panelText}
               </p>
 
-              {/* Connectivity Items */}
               <div className="mt-9">
                 {content.items.map((text, index) => {
                   const Icon = itemIcons[index % itemIcons.length];
@@ -114,7 +108,6 @@ export default function LocationAdvantageSection() {
                 })}
               </div>
 
-              {/* Location Footer */}
               <div className="mt-auto pt-9">
                 <div className="flex items-start gap-4 border-t border-white/15 pt-6">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#F48220] text-white">
@@ -135,9 +128,7 @@ export default function LocationAdvantageSection() {
             </div>
           </div>
 
-          {/* Right Visual Area */}
           <div className="flex flex-col gap-6">
-            {/* Image */}
             <div className="relative overflow-hidden border border-[#2C3A83]/10 bg-white p-3 shadow-[0_20px_65px_rgba(27,35,75,0.1)] sm:p-4">
               <div className="relative overflow-hidden">
                 <FramedImage
@@ -172,7 +163,6 @@ export default function LocationAdvantageSection() {
               </div>
             </div>
 
-            {/* Quote */}
             <div className="relative overflow-hidden border border-[#2C3A83]/10 bg-white shadow-[0_14px_45px_rgba(27,35,75,0.07)]">
               <span
                 aria-hidden="true"

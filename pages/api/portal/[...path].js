@@ -103,7 +103,6 @@ export default async function handler(req, res) {
           throw fail(
             "Invitation could not be sent. Check SMTP settings or whether this email already has an account.",
           );
-        // The database invitation trigger binds the new identity atomically.
         return res.json({ message: "Invitation sent to the client." });
       }
       if (action) throw fail("Not found.", 404);
@@ -287,7 +286,6 @@ export default async function handler(req, res) {
     }
 
     if (route === "media" && id && !action && !write) {
-      // This lookup uses the viewer's JWT and RLS before issuing a short-lived URL.
       const item = check(
         await db
           .from("portal_media")

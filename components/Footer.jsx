@@ -15,7 +15,6 @@ const quickLinks = [
   { name: "Certification", href: "/certification" },
   { name: "Gallery", href: "/gallery" },
   { name: "Contact", href: "/contact" },
-  // { name: "Client Login", href: "/login" },
 ];
 
 const projectLinks = [
@@ -113,7 +112,6 @@ export default function Footer() {
 
   return (
     <footer className="relative isolate overflow-hidden bg-[#111A46] text-white">
-      {/* Background Decoration */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#111A46_0%,#202D72_55%,#172057_100%)]" />
 
@@ -128,7 +126,6 @@ export default function Footer() {
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:72px_72px]" />
       </div>
 
-      {/* Top Consultation Banner */}
       <div className="border-b border-white/10">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-12">
           <div className="flex flex-col gap-6 py-9 sm:flex-row sm:items-center sm:justify-between lg:py-11">
@@ -159,9 +156,7 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-12">
-        {/* Main Footer */}
         <div className="grid gap-12 py-14 sm:py-16 lg:grid-cols-[1.25fr_0.7fr_0.85fr_1.2fr] lg:gap-10 lg:py-20">
-          {/* Brand Column */}
           <div className="min-w-0">
             <Link
               href="/"
@@ -203,13 +198,10 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
           <FooterColumn title="Quick Links" links={quickLinks} />
 
-          {/* Project Links */}
           <FooterColumn title="Explore Project" links={projectLinks} />
 
-          {/* Contact and Newsletter */}
           <div className="min-w-0">
             <FooterTitle title="Get in Touch" />
 
@@ -232,7 +224,6 @@ export default function Footer() {
               />
             </div>
 
-            {/* Newsletter */}
             <form
               action="https://api.web3forms.com/submit"
               method="POST"
@@ -319,7 +310,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div className="flex flex-col gap-5 border-t border-white/10 py-6 text-xs font-medium text-white/50 lg:flex-row lg:items-center lg:justify-between">
           <p>
             Copyright © {year}{" "}

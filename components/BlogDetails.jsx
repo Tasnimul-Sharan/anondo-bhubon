@@ -11,7 +11,6 @@ export default function BlogDetails({ blogsData }) {
   return (
     <section className="bg-[#f8f7f3]">
       <div className="mx-auto max-w-7xl px-5 py-12 md:px-8 md:py-20">
-        {/* Main Image */}
         <div className="mx-auto max-w-6xl">
           <div className="relative overflow-hidden rounded-[30px] border border-white bg-white p-2 shadow-[0_30px_90px_rgba(15,23,42,0.12)]">
             <div className="relative h-[300px] overflow-hidden rounded-[24px] md:h-[600px]">
@@ -29,7 +28,6 @@ export default function BlogDetails({ blogsData }) {
           </div>
         </div>
 
-        {/* Header Under Image */}
         <div className="mx-auto mt-12 max-w-4xl text-center pb-12">
           <span className="mb-5 inline-flex rounded-full border border-primary/20 bg-white px-5 py-2 text-xs font-bold uppercase tracking-[0.24em] text-primary shadow-sm">
             Blog Article
@@ -44,9 +42,7 @@ export default function BlogDetails({ blogsData }) {
           </p>
         </div>
 
-        {/* Article Body */}
         <div className="mx-auto mt-18 grid max-w-6xl gap-10 lg:grid-cols-[1fr_280px]">
-          {/* Main Article */}
           <article className="rounded-[30px] border border-gray-100 bg-white px-6 py-4 shadow-[0_22px_70px_rgba(15,23,42,0.06)] md:px-10 md:py-6">
             {sections.map((section, index) => (
               <div key={index} className=" py-10 first:pt-6 last:pb-6">
@@ -85,10 +81,8 @@ export default function BlogDetails({ blogsData }) {
             ))}
           </article>
 
-          {/* Right Panel */}
           <aside className="lg:sticky lg:top-24 lg:h-fit">
             <div className="rounded-[30px] border border-gray-100 bg-white p-6 shadow-[0_22px_70px_rgba(15,23,42,0.07)]">
-              {/* Article Info */}
               <div className="border-b border-gray-100 pb-6">
                 <p className="mb-4 text-xs font-bold uppercase tracking-[0.22em] text-gray-400">
                   Article Info
@@ -123,7 +117,6 @@ export default function BlogDetails({ blogsData }) {
                 </div>
               </div>
 
-              {/* Tags */}
               {blogPost.postTags?.length > 0 && (
                 <div className="border-b border-gray-100 py-6">
                   <div className="mb-4 flex items-center gap-2">
@@ -146,7 +139,6 @@ export default function BlogDetails({ blogsData }) {
                 </div>
               )}
 
-              {/* Share */}
               <div className="pt-6">
                 <div className="mb-4 flex items-center gap-2">
                   <FiShare2 className="text-primary" />

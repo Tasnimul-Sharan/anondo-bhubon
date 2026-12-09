@@ -89,7 +89,6 @@ export default function FinalRendersSection() {
       id="final-renders"
       className="relative isolate overflow-hidden bg-[#F4F2ED] py-20 sm:py-24 lg:py-32"
     >
-      {/* Premium Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#F8F6F1_0%,#FFFFFF_48%,#EEF0F7_100%)]" />
 
@@ -109,7 +108,6 @@ export default function FinalRendersSection() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className="mb-12 grid gap-8 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -145,11 +143,8 @@ export default function FinalRendersSection() {
           </div>
         </div>
 
-        {/* Gallery Grid */}
-{/* Gallery Grid */}
 <div className="grid gap-6 md:grid-cols-2">
   {homepageRenders.map((image, index) => {
-    // 01, 04, 07, 10 নম্বর image full width হবে
     const isFullWidth = index % 3 === 0;
 
     return (
@@ -185,10 +180,8 @@ export default function FinalRendersSection() {
               className="object-cover transition duration-700 group-hover:scale-[1.045]"
             />
 
-            {/* Image Overlay */}
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(23,32,58,0.02)_20%,rgba(23,32,58,0.18)_55%,rgba(23,32,58,0.9)_100%)]" />
 
-            {/* Number */}
             <div
               className={`absolute left-5 top-5 flex items-center justify-center bg-[#202D72] font-bold text-white shadow-[0_10px_25px_rgba(22,31,77,0.28)] transition duration-300 group-hover:bg-[#F48220] ${
                 isFullWidth
@@ -199,7 +192,6 @@ export default function FinalRendersSection() {
               {String(index + 1).padStart(2, "0")}
             </div>
 
-            {/* Expand Icon */}
             <div
               className={`absolute right-5 top-5 flex items-center justify-center border border-white/20 bg-white/90 text-[#202D72] backdrop-blur-md transition duration-300 group-hover:bg-[#F48220] group-hover:text-white ${
                 isFullWidth
@@ -210,7 +202,6 @@ export default function FinalRendersSection() {
               <FiMaximize2 />
             </div>
 
-            {/* Content */}
             <div
               className={`absolute inset-x-0 bottom-0 ${
                 isFullWidth ? "p-6 sm:p-8 lg:p-10" : "p-6"
@@ -251,7 +242,6 @@ export default function FinalRendersSection() {
   })}
 </div>
 
-        {/* Bottom Gallery CTA */}
         <div className="mt-10 flex flex-col gap-5 border border-[#2C3A83]/10 bg-white p-6 shadow-[0_14px_45px_rgba(27,35,75,0.06)] sm:flex-row sm:items-center sm:justify-between sm:p-7">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F48220]">
@@ -274,7 +264,6 @@ export default function FinalRendersSection() {
         </div>
       </div>
 
-      {/* Image Preview Modal */}
       {activeImage && activeIndex !== null && (
         <div
           className="fixed inset-0 z-[9999] flex items-center justify-center bg-[#10162D]/95 p-4 backdrop-blur-md sm:p-6"
@@ -287,7 +276,6 @@ export default function FinalRendersSection() {
             className="relative w-full max-w-7xl"
             onClick={(event) => event.stopPropagation()}
           >
-            {/* Modal Header */}
             <div className="mb-4 flex items-center justify-between gap-4">
               <div className="min-w-0">
                 <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F7A55A]">
@@ -309,7 +297,6 @@ export default function FinalRendersSection() {
               </button>
             </div>
 
-            {/* Preview Image */}
             <div className="relative h-[65vh] overflow-hidden border border-white/10 bg-black/20 shadow-[0_35px_100px_rgba(0,0,0,0.4)] sm:h-[75vh]">
               <Image
                 src={activeImage.src}
@@ -320,7 +307,6 @@ export default function FinalRendersSection() {
                 className="object-contain"
               />
 
-              {/* Previous Button */}
               <button
                 type="button"
                 onClick={showPreviousImage}
@@ -330,7 +316,6 @@ export default function FinalRendersSection() {
                 <FiChevronLeft />
               </button>
 
-              {/* Next Button */}
               <button
                 type="button"
                 onClick={showNextImage}
@@ -341,7 +326,6 @@ export default function FinalRendersSection() {
               </button>
             </div>
 
-            {/* Modal Footer */}
             <div className="mt-4 flex flex-col gap-4 border border-white/10 bg-white/[0.06] p-4 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center gap-4">
                 <span className="flex h-11 w-11 items-center justify-center bg-[#F48220] text-xs font-bold text-white">

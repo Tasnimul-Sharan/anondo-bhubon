@@ -1,4 +1,3 @@
--- Run once in the Supabase SQL editor, before inviting clients.
 create extension if not exists pgcrypto;
 
 create table public.portal_admins (
@@ -93,7 +92,6 @@ create policy media_owner on public.portal_media for select to authenticated usi
 );
 revoke all on public.portal_clients, public.portal_villas, public.portal_updates, public.portal_media from anon, authenticated;
 grant select, insert, update on public.portal_clients, public.portal_villas, public.portal_updates, public.portal_media to authenticated;
--- Only the server can link identities and mark verified Cloudinary uploads ready.
 revoke insert, update on public.portal_clients, public.portal_media from authenticated;
 grant insert(full_name,email,phone,address,country,occupation,emergency_contact,status), update(full_name,phone,address,country,occupation,emergency_contact,status) on public.portal_clients to authenticated;
 
@@ -120,7 +118,6 @@ create trigger audit_villas after insert or update on public.portal_villas for e
 create trigger audit_updates after insert or update on public.portal_updates for each row execute function public.audit_portal_change();
 create trigger audit_media after insert or update on public.portal_media for each row execute function public.audit_portal_change();
 
--- Supabase invitation creates the identity; bind it to the pre-created client.
 create function public.link_portal_invitation() returns trigger language plpgsql security definer set search_path = '' as $$
 begin
   if NEW.invited_at is not null then

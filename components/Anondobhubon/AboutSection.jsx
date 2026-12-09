@@ -12,22 +12,17 @@ export default function AboutSection() {
       id="about"
       className="relative isolate overflow-hidden bg-[#F7F5F0] py-20 sm:py-24 lg:py-32"
     >
-{/* About Section Background */}
 <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-  {/* Base Background */}
   <div className="absolute inset-0 bg-[linear-gradient(135deg,#FAF8F3_0%,#FFFFFF_52%,#F1F3F8_100%)]" />
 
-  {/* Soft Brand Glows */}
   <div className="absolute -left-32 top-24 h-[360px] w-[360px] rounded-full bg-[#F48220]/10 blur-[110px]" />
 
   <div className="absolute -right-36 bottom-0 h-[460px] w-[460px] rounded-full bg-[#2C3A83]/10 blur-[130px]" />
 
-  {/* Architectural Frame */}
   <div className="absolute left-[6%] top-[12%] h-[76%] w-[88%] border border-[#2C3A83]/[0.045]" />
 
   <div className="absolute left-[8%] top-[16%] h-[68%] w-[84%] border border-[#F48220]/[0.045]" />
 
-  {/* Decorative Curves */}
   <div className="absolute -right-36 top-10 h-[430px] w-[430px] rounded-full border border-[#2C3A83]/[0.06]" />
 
   <div className="absolute -right-20 top-24 h-[300px] w-[300px] rounded-full border border-[#2C3A83]/[0.07]" />
@@ -47,7 +42,6 @@ export default function AboutSection() {
 
       <div className="relative z-10 mx-auto w-full max-w-[1380px] px-6 xl:px-0">
         <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center xl:gap-14">
-          {/* Content */}
           <div>
             <div className="mb-5 flex items-center gap-4">
               <span className="h-px w-12 bg-[#F48220]" />
@@ -159,7 +153,6 @@ export default function AboutSection() {
                 </a>
               </div>
 
-              {/* Who the township serves */}
               <div className="divide-y divide-[#2C3A83]/10 sm:grid sm:grid-cols-3 sm:divide-x sm:divide-y-0">
                 {cardPoints.map((item, index) => (
                   <article
@@ -188,7 +181,6 @@ export default function AboutSection() {
               </div>
             </div>
 
-            {/* Bottom Statement Card (from unused first image) */}
             <div className="relative mt-6 overflow-hidden border border-[#2C3A83]/12 border-l-[3px] border-l-[#F48220] bg-white p-6 shadow-[0_14px_40px_rgba(27,35,75,0.06)] sm:p-7">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <p className="inline-flex items-center gap-2 bg-[#F48220]/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-[#F48220]">

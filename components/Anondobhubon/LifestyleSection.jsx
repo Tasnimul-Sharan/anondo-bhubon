@@ -6,7 +6,6 @@ export default function LifestyleSection() {
     <section className="bg-[#FFFFFF] py-20 sm:py-24 lg:py-28">
       <div className="site-shell">
         <div className="grid gap-10 lg:grid-cols-[1fr_0.92fr] lg:items-center">
-          {/* Left Image */}
           <div className="border border-[#5F6AA2]/20 bg-[#FFFFFF] p-3 shadow-sm">
             <FramedImage
               src={finalRenderAssets.riverside}
@@ -16,7 +15,6 @@ export default function LifestyleSection() {
             />
           </div>
 
-          {/* Right Content */}
           <div>
             <div className="flex items-center gap-4">
               <span className="h-[2px] w-12 bg-[#F48220]" />
@@ -64,7 +62,6 @@ export default function LifestyleSection() {
               </div>
             </div>
 
-            {/* <div className="mt-7 h-[3px] w-16 bg-[#F48220]" /> */}
           </div>
         </div>
       </div>

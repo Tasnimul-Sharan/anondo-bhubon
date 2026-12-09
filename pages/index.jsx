@@ -165,7 +165,6 @@ export default function Home() {
         <FinalRendersSection />
         <BenefitsSection />
         <TimelineSection />
-        {/* <LifestyleSection /> */}
         <ContactSection />
       </main>
     </>

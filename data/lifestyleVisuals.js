@@ -412,7 +412,6 @@ const lifestyleVisuals = {
   },
 };
 
-// Keep the original document wording separate from its presentation images.
 export function withLifestyleVisuals(slug, documentContent) {
   const page = lifestyleVisuals[slug];
   if (!page) return documentContent;

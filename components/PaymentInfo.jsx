@@ -53,105 +53,10 @@ export default function PaymentInfo() {
               Payment Procedures
             </span>
 
-            {/* <h1 className="mt-6 text-3xl font-bold tracking-tight text-primary sm:text-4xl lg:text-5xl">
-              Bank account details for Anondo Cityscapers Ltd.
-            </h1>
-
-            <p className="mt-5 max-w-3xl text-base leading-8 text-primary/75">
-              Payments may be made through bank-to-bank transfer or authorized
-              money exchange support. Please verify the account details,
-              reference information, and receipt preservation requirements
-              before sending any payment.
-            </p> */}
           </div>
 
-          {/* <div className="min-w-0 rounded-lg border border-border_color bg-white p-5 shadow-soft sm:p-6">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-secondary">
-              Payment Checklist
-            </p>
-            <div className="mt-4 grid gap-3">
-              {paymentChecks.map((item) => (
-                <div
-                  key={item}
-                  className="flex gap-3 rounded-lg border border-border_color bg-off_white p-4 text-sm font-semibold leading-6 text-primary"
-                >
-                  <FaCheck className="mt-1 shrink-0 text-secondary" />
-                  <span>{item}</span>
-                </div>
-              ))}
-            </div>
-          </div> */}
         </div>
 
-        {/* <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          {cityscapersBanks.map((bank) => (
-            <article
-              key={bank.sl}
-              className="min-w-0 overflow-hidden rounded-lg border border-border_color bg-white shadow-soft transition duration-300 hover:border-primary/30 hover:shadow-lift"
-            >
-              <div className="border-b border-secondary/30 bg-primary p-6 text-white">
-                <div className="flex items-start justify-between gap-5">
-                  <div className="min-w-0">
-                    <p className="text-xs font-bold uppercase tracking-[0.24em] text-secondary">
-                      Bank Account {bank.sl}
-                    </p>
-                    <h2 className="mt-3 text-2xl font-bold">{bank.bank}</h2>
-                    <p className="mt-2 text-sm font-semibold text-white/75">
-                      {bank.branch}
-                    </p>
-                  </div>
-
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white text-xl text-primary">
-                    <FaBuildingColumns />
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-4 p-6">
-                <InfoRow label="Account Name" value={bank.accountName} />
-
-                <CopyRow
-                  label="Account No"
-                  value={bank.accountNo}
-                  copied={copied}
-                  onCopy={handleCopy}
-                />
-
-                <CopyRow
-                  label="Swift Code"
-                  value={bank.swift}
-                  copied={copied}
-                  onCopy={handleCopy}
-                />
-
-                <CopyRow
-                  label="Routing No"
-                  value={bank.routing}
-                  copied={copied}
-                  onCopy={handleCopy}
-                />
-              </div>
-            </article>
-          ))}
-        </div>
-
-        <p className="mt-5 flex items-start gap-2 rounded-lg border border-secondary/35 bg-white px-5 py-4 text-sm font-semibold leading-6 text-primary shadow-soft">
-          <span aria-hidden="true" className="text-base font-bold text-secondary">
-            *
-          </span>
-          <span>
-            Prior to making any bank transfer, please contact our official
-            hotline (
-            <a
-              href="tel:+8801331115500"
-              className="font-bold text-secondary underline-offset-4 hover:underline"
-            >
-              +880 1331-115500
-            </a>
-            ) to obtain your booking reference and re-confirm the account
-            details.
-          </span>
-        </p> */}
 
         <PaymentInstructions />
       </div>

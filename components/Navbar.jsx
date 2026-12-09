@@ -47,7 +47,6 @@ const menuItems = [
         name: title,
         path: `/masterplan/${slug}`,
       })),
-      // { name: "Master Plan Overview", path: "/masterplan" },
     ],
   },
   {
@@ -55,27 +54,13 @@ const menuItems = [
     name: "Lifestyle",
     wide: true,
     submenu: [
-      // {
-      //   name: lifestyleOverview.title,
-      //   path: lifestyleOverview.path,
-      //   featured: "top",
-      // },
       ...lifestylePreviews.map(({ slug, number, title }) => ({
         number,
         name: title,
         path: `/lifestyle/${slug}`,
       })),
-      // {
-      //   name: "Lifestyle Amenities",
-      //   path: "/lifestyle-amenities",
-      //   featured: "bottom",
-      // },
     ],
   },
-  // {
-  //   name: "NRB Services",
-  //   path: "/nrb",
-  // },
   {
     name: "Certifications",
     path: "/certification",
@@ -83,14 +68,6 @@ const menuItems = [
   {
     name: "Purchase & Policies",
     submenu: [
-      // {
-      //   name: "Client Portal",
-      //   path: "/login",
-      // },
-      // {
-      //   name: "Career Opportunities",
-      //   path: "/career-opportunities",
-      // },
       {
         name: "Payment Procedures",
         path: "/payment-procedures",
@@ -99,10 +76,6 @@ const menuItems = [
         name: "Terms and Conditions",
         path: "/terms-and-conditions",
       },
-      // {
-      //   name: "Privacy Policy",
-      //   path: "/privacy-policy",
-      // },
     ],
   },
   {
@@ -361,7 +334,6 @@ function DesktopDropdown({ item }) {
                 <Link
                   href={subItem.path}
                   onClick={(event) => {
-                    // Let Next handle the hash without a second Lenis anchor scroll.
                     event.stopPropagation();
                     setIsOpen(false);
                   }}
@@ -387,10 +359,6 @@ export default function Navbar() {
   const [openMobileSubmenu, setOpenMobileSubmenu] = useState(null);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  /*
-   * Same scrolling effect as the old navbar.
-   * Top bar hides after scrolling 60px.
-   */
   useEffect(() => {
     const onScroll = () => {
       setIsScrolled(window.scrollY > 60);
@@ -407,9 +375,6 @@ export default function Navbar() {
     };
   }, []);
 
-  /*
-   * Prevent background scrolling while mobile menu is open.
-   */
   useEffect(() => {
     if (!isMenuOpen) return;
 
@@ -445,7 +410,6 @@ export default function Navbar() {
           isScrolled ? "shadow-inner" : "shadow-none"
         }`}
       >
-        {/* Desktop Top Bar */}
         <div
           className={`relative hidden overflow-hidden bg-[#202D72] text-white transition-all duration-500 xl:block ${
             isScrolled
@@ -453,11 +417,9 @@ export default function Navbar() {
               : "max-h-[90px] py-3 opacity-100"
           }`}
         >
-          {/* Bottom Accent */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#F48220]/55 to-transparent" />
 
           <div className="custom-container mx-auto flex items-center justify-between gap-8">
-            {/* Contact Information */}
             <div className="flex items-center gap-7">
               <a
                 href="tel:+8801331115500"
@@ -494,14 +456,7 @@ export default function Navbar() {
               </div>
             </div>
 
-            {/* Social and Language */}
             <div className="flex items-center gap-4">
-              {/* <Link
-                href="/login"
-                className="flex items-center gap-2 text-sm font-semibold text-white hover:underline"
-              >
-                <FiUser aria-hidden="true" /> Client Portal   
-              </Link> */}
               <div className="flex items-center gap-2.5">
                 {socialLinks.map(({ icon: Icon, href, label }) => (
                   <a
@@ -519,47 +474,12 @@ export default function Navbar() {
 
               <span className="h-6 w-px bg-white/15" />
 
-              {/* <label className="relative flex items-center">
-                <FiGlobe className="pointer-events-none absolute left-3.5 text-base text-[#F7A55A]" />
-
-                <select
-                  aria-label="Select website language"
-                  defaultValue=""
-                  onChange={handleLanguageChange}
-                  className="h-9 min-w-[158px] cursor-pointer appearance-none border border-white/15 bg-white/[0.07] pl-10 pr-9 text-sm font-semibold text-white outline-none transition duration-300 hover:border-white/35 focus:border-[#F48220]"
-                >
-                  <option
-                    value=""
-                    className="text-[#202D72]"
-                  >
-                    Choose Language
-                  </option>
-
-                  <option
-                    value="en"
-                    className="text-[#202D72]"
-                  >
-                    English
-                  </option>
-
-                  <option
-                    value="bn"
-                    className="text-[#202D72]"
-                  >
-                    বাংলা
-                  </option>
-                </select>
-
-                <FiChevronDown className="pointer-events-none absolute right-3 text-sm text-white/60" />
-              </label> */}
             </div>
           </div>
         </div>
 
-        {/* Main Navigation */}
         <div className="border-b border-[#2C3A83]/10 bg-white">
           <div className="custom-container mx-auto flex h-[102px] items-center justify-between">
-            {/* Logo */}
             <Link
               href="/"
               aria-label="Anondo Bhubon homepage"
@@ -576,7 +496,6 @@ export default function Navbar() {
               />
             </Link>
 
-            {/* Desktop Navigation */}
             <nav className="hidden xl:block" aria-label="Primary navigation">
               <ul className="flex items-center gap-4 2xl:gap-7">
                 {menuItems.map((item) => (
@@ -598,7 +517,6 @@ export default function Navbar() {
               </ul>
             </nav>
 
-            {/* Desktop CTA */}
             <div className="hidden shrink-0 xl:block">
               <Link
                 href="/contact"
@@ -610,7 +528,6 @@ export default function Navbar() {
               </Link>
             </div>
 
-            {/* Mobile Menu Button */}
             <button
               type="button"
               onClick={() => {
@@ -631,7 +548,6 @@ export default function Navbar() {
         </div>
       </header>
 
-      {/* Mobile Navigation */}
       <div
         id="mobile-navigation"
         aria-hidden={!isMenuOpen}
@@ -641,7 +557,6 @@ export default function Navbar() {
             : "invisible translate-x-full opacity-0"
         }`}
       >
-        {/* Mobile Background */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute -right-32 top-20 h-80 w-80 rounded-full border border-[#2C3A83]/10" />
 
@@ -651,7 +566,6 @@ export default function Navbar() {
         </div>
 
         <div className="relative z-10 flex h-full flex-col overflow-y-auto">
-          {/* Mobile Header */}
           <div className="flex h-[88px] shrink-0 items-center justify-between overflow-hidden border-b border-[#2C3A83]/10 bg-white px-5 sm:px-7">
             <Link
               href="/"
@@ -678,7 +592,6 @@ export default function Navbar() {
             </button>
           </div>
 
-          {/* Mobile Menu Content */}
           <div className="flex flex-1 flex-col px-5 py-8 sm:px-7">
             <div className="mb-7 flex items-center gap-4">
               <span className="h-px w-10 bg-[#F48220]" />
@@ -784,7 +697,6 @@ export default function Navbar() {
               </ul>
             </nav>
 
-            {/* Mobile CTA */}
             <Link
               href="/contact"
               onClick={closeMobileMenu}
@@ -795,7 +707,6 @@ export default function Navbar() {
               <FiArrowUpRight className="text-lg" />
             </Link>
 
-            {/* Mobile Contact Information */}
             <div className="mt-8 border border-[#2C3A83]/10 bg-white p-5">
               <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F48220]">
                 Contact Information
@@ -827,7 +738,6 @@ export default function Navbar() {
                 </div>
               </div>
 
-              {/* Mobile Social and Language */}
               <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[#2C3A83]/10 pt-5">
                 <div className="flex gap-2">
                   {socialLinks.map(({ icon: Icon, href, label }) => (
@@ -844,24 +754,6 @@ export default function Navbar() {
                   ))}
                 </div>
 
-                {/* <label className="relative flex items-center">
-                  <FiGlobe className="pointer-events-none absolute left-3 text-sm text-[#F48220]" />
-
-                  <select
-                    aria-label="Select website language"
-                    defaultValue=""
-                    onChange={handleLanguageChange}
-                    className="h-10 cursor-pointer appearance-none border border-[#2C3A83]/10 bg-white pl-9 pr-8 text-xs font-bold text-[#202D72] outline-none"
-                  >
-                    <option value="">Language</option>
-
-                    <option value="en">English</option>
-
-                    <option value="bn">বাংলা</option>
-                  </select>
-
-                  <FiChevronDown className="pointer-events-none absolute right-2.5 text-xs text-[#202D72]/50" />
-                </label> */}
               </div>
             </div>
           </div>

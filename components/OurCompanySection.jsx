@@ -127,11 +127,9 @@ const companies = [
 export default function OurCompanySection() {
   return (
     <div className="bg-[#F7F5F0] text-primary">
-      {/* Section 1: About Anondo Group */}
       <section className="border-b border-primary/10 bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-16">
-            {/* Left Overview */}
             <div>
               <div className="flex items-center gap-3">
                 <span className="h-[3px] w-10 bg-secondary" />
@@ -159,7 +157,6 @@ export default function OurCompanySection() {
                 Bangladesh.
               </p>
 
-              {/* Business Sectors Strip */}
               <div className="mt-9 grid grid-cols-2 gap-3.5 sm:grid-cols-4">
                 {businessSectors.map((sector) => {
                   const Icon = sector.icon;
@@ -180,7 +177,6 @@ export default function OurCompanySection() {
               </div>
             </div>
 
-            {/* Right Group Identity & Core Strength Card */}
             <div className="border border-primary/12 border-t-[3px] border-t-secondary bg-[#FAF9F6] p-7 shadow-[0_18px_50px_rgba(23,32,58,0.06)] sm:p-10">
               <div className="flex items-center justify-center border border-primary/10 bg-white px-6 py-6">
                 <div className="relative h-36 w-56 sm:h-40 sm:w-64">
@@ -223,7 +219,6 @@ export default function OurCompanySection() {
         </div>
       </section>
 
-      {/* Section 2: Our Companies under Anondo Group */}
       <section id="our-company" className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
@@ -245,7 +240,6 @@ export default function OurCompanySection() {
                 className="group border border-primary/12 border-l-[3px] border-l-secondary bg-white p-6 shadow-[0_14px_40px_rgba(23,32,58,0.05)] transition duration-300 hover:border-primary/80 hover:shadow-[0_20px_50px_rgba(23,32,58,0.09)] sm:p-8 lg:p-10"
               >
                 <div className="grid gap-7 lg:grid-cols-[260px_1fr] lg:items-center lg:gap-10">
-                  {/* Company Logo Box */}
                   <a
                     href={company.link}
                     target="_blank"
@@ -268,7 +262,6 @@ export default function OurCompanySection() {
                     </div>
                   </a>
 
-                  {/* Company Details */}
                   <div className="min-w-0">
                     <div className="flex flex-col gap-4 border-b border-primary/10 pb-5 sm:flex-row sm:items-center sm:justify-between">
                       <div className="flex items-baseline gap-3.5">
@@ -304,9 +297,7 @@ export default function OurCompanySection() {
                       </a>
                     </div>
 
-                    {/* Contact & Address Grid */}
                     <div className="mt-5 grid gap-5 sm:grid-cols-2">
-                      {/* Email */}
                       <div className="flex items-start gap-3.5">
                         <span className="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center bg-secondary/12 text-secondary">
                           <FiMail className="text-sm" />
@@ -324,7 +315,6 @@ export default function OurCompanySection() {
                         </div>
                       </div>
 
-                      {/* Phone */}
                       <div className="flex items-start gap-3.5">
                         <span className="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center bg-secondary/12 text-secondary">
                           <FiPhoneCall className="text-sm" />
@@ -348,7 +338,6 @@ export default function OurCompanySection() {
                         </div>
                       </div>
 
-                      {/* Project Address */}
                       {company.projectAddress && (
                         <div className="flex items-start gap-3.5">
                           <span className="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center bg-secondary/12 text-secondary">
@@ -365,7 +354,6 @@ export default function OurCompanySection() {
                         </div>
                       )}
 
-                      {/* Corporate Office */}
                       <div
                         className={`flex items-start gap-3.5 ${
                           !company.projectAddress ? "sm:col-span-2" : ""

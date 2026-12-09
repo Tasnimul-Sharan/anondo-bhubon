@@ -1,7 +1,5 @@
 import { finalRenderAssets } from "./finalRendersData";
 
-// Homepage copy — taken word-for-word from the approved SUMMARY document.
-// No figures (bighas, minutes, dates, counts) are used on the homepage.
 
 export const aboutContent = {
   eyebrow: "The Dream That Inspired Anondo Bhubon",

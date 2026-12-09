@@ -66,7 +66,6 @@ export default function ProjectDetails({ project }) {
 
   return (
     <div className="w-full overflow-hidden bg-[#F7F8FC]">
-      {/* ================= HERO ================= */}
       <section className="relative">
         <div className="mx-auto max-w-7xl px-6 pt-8">
           <div className="relative overflow-hidden rounded-[2rem] bg-[#07111F] shadow-[0_35px_100px_rgba(8,17,31,0.22)] sm:rounded-[2.8rem]">
@@ -83,7 +82,6 @@ export default function ProjectDetails({ project }) {
               <div className="absolute inset-0 bg-gradient-to-r from-[#07111F]/95 via-[#07111F]/55 to-transparent" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#07111F]/90 via-transparent to-[#07111F]/20" />
 
-              {/* Hero Content */}
               <div className="absolute inset-0 flex items-end">
                 <div className="w-full p-6 sm:p-10 lg:p-14">
                   <div className="max-w-3xl">
@@ -126,7 +124,6 @@ export default function ProjectDetails({ project }) {
                 </div>
               </div>
 
-              {/* Floating Mini Showcase */}
               {showcaseImages.length > 0 && (
                 <div className="absolute bottom-8 right-8 hidden w-[380px] grid-cols-2 gap-3 lg:grid">
                   {showcaseImages.map((img, index) => (
@@ -153,7 +150,6 @@ export default function ProjectDetails({ project }) {
         </div>
       </section>
 
-      {/* ================= IMAGE SHOWCASE ================= */}
       {allGalleryImages.length > 1 && (
         <section className="mx-auto max-w-7xl px-6 py-16">
           <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
@@ -246,10 +242,8 @@ export default function ProjectDetails({ project }) {
         </section>
       )}
 
-      {/* ================= CONTENT ================= */}
       <section className="mx-auto max-w-7xl px-6 pb-10">
         <div className="grid gap-8 lg:grid-cols-[0.34fr_0.66fr]">
-          {/* Left Sticky Panel */}
           <aside className="lg:sticky lg:top-24 lg:h-fit">
             <div className="overflow-hidden rounded-[2rem] bg-[#07111F] p-8 text-white shadow-[0_28px_80px_rgba(8,17,31,0.18)]">
               <p className="text-xs font-bold uppercase tracking-[0.26em] text-[#F48220]">
@@ -296,9 +290,7 @@ export default function ProjectDetails({ project }) {
             </div>
           </aside>
 
-          {/* Right Details */}
           <div>
-            {/* Old Description Support */}
             {description && description.length > 0 && (
               <div className="mb-8 rounded-[2rem] border border-white bg-white p-7 shadow-[0_22px_65px_rgba(15,23,42,0.08)]">
                 <h2 className="text-2xl font-bold text-[#111827]">
@@ -321,7 +313,6 @@ export default function ProjectDetails({ project }) {
               </div>
             )}
 
-            {/* New Sections */}
             {sections.length > 0 && (
               <div className="grid gap-6">
                 {sections.map((section, index) => (
@@ -374,7 +365,6 @@ export default function ProjectDetails({ project }) {
               </div>
             )}
 
-            {/* Notes */}
             {notes && notes.length > 0 && (
               <div className="mt-8 rounded-[2rem] border border-[#F48220]/20 bg-[#FFF7ED] p-7 shadow-[0_22px_65px_rgba(15,23,42,0.06)]">
                 <h3 className="text-xl font-bold text-[#111827]">
@@ -398,7 +388,6 @@ export default function ProjectDetails({ project }) {
         </div>
       </section>
 
-      {/* ================= MAP ================= */}
       <section className="mx-auto max-w-7xl px-6 py-16">
         <ProjectLocation />
       </section>

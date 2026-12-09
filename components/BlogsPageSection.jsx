@@ -12,12 +12,10 @@ export default function BlogsPageSection() {
 
   return (
     <section className="relative overflow-hidden bg-[#F8F9FC] py-20 sm:py-24">
-      {/* Background Decorative Shape */}
       <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
       <div className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-secondary/10 blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Heading */}
         <div className="mx-auto mb-14 max-w-3xl text-center">
           <div className="mb-5 flex items-center justify-center gap-4">
             <span className="h-[2px] w-12 bg-primary" />
@@ -37,13 +35,11 @@ export default function BlogsPageSection() {
           </p>
         </div>
 
-        {/* Featured Blog */}
         {featuredBlog && (
           <Link
             href={`/blogs/${featuredBlog.slug}`}
             className="group mb-12 grid overflow-hidden rounded-[2rem] border border-border_color bg-white shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift lg:grid-cols-[1.08fr_0.92fr]"
           >
-            {/* Featured Image */}
             <div className="relative min-h-[320px] overflow-hidden lg:min-h-[500px]">
               <Image
                 src={featuredBlog.image}
@@ -61,7 +57,6 @@ export default function BlogsPageSection() {
               </div>
             </div>
 
-            {/* Featured Content */}
             <div className="flex flex-col justify-center p-7 sm:p-10 lg:p-12">
               <div className="mb-5 flex flex-wrap items-center gap-4 text-sm text-gray-500">
                 <span className="flex items-center gap-2">
@@ -93,7 +88,6 @@ export default function BlogsPageSection() {
           </Link>
         )}
 
-        {/* Blog Grid */}
         <div className="grid gap-8 md:grid-cols-2">
           {otherBlogs.map((item) => (
             <BlogCard key={item.id} item={item} />
@@ -110,7 +104,6 @@ function BlogCard({ item }) {
       href={`/blogs/${item.slug}`}
       className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-border_color bg-white shadow-soft transition-all duration-500 hover:-translate-y-2 hover:shadow-lift"
     >
-      {/* Image */}
       <div className="relative h-64 overflow-hidden">
         <Image
           src={item.image}
@@ -139,7 +132,6 @@ function BlogCard({ item }) {
         </div>
       </div>
 
-      {/* Content */}
       <div className="flex flex-1 flex-col p-6">
         <h3 className="line-clamp-2 text-xl font-bold leading-snug tracking-[-0.02em] text-soft_black transition group-hover:text-primary">
           {item.title}

@@ -114,10 +114,8 @@ export default function TermsAndConditions() {
         />
       )}
 
-      {/* Main Readable Document Sheet */}
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-8 sm:py-16 lg:py-20">
         <div className="border border-primary/12 border-t-[3px] border-t-secondary bg-white shadow-[0_18px_50px_rgba(23,32,58,0.06)]">
-          {/* Part 1: Plot Prices & Payment Method */}
           <section
             aria-labelledby="terms-plot-prices"
             className="p-6 sm:p-10 lg:p-12"
@@ -152,7 +150,6 @@ export default function TermsAndConditions() {
             </dl>
           </section>
 
-          {/* Part 2: Inclusive Costs, Exclusive Costs, Land Usage Ratio */}
           <section
             aria-label="Costs and land usage"
             className="border-t border-primary/10 bg-[#FAF9F6] p-6 sm:p-10 lg:p-12"
@@ -185,7 +182,6 @@ export default function TermsAndConditions() {
             </div>
           </section>
 
-          {/* Part 3: Numbered TERMS AND CONDITIONS (1-8) */}
           <section
             aria-labelledby="terms-numbered-list"
             className="border-t border-primary/10 p-6 sm:p-10 lg:p-12"

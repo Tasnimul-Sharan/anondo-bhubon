@@ -27,31 +27,25 @@ export default function BenefitsSection() {
       id="pricing"
       className="relative isolate overflow-hidden bg-[#F3F1EC] py-20 sm:py-24 lg:py-32"
     >
-      {/* Architectural Background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
-        {/* Grid Pattern */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(44,58,131,0.045)_1px,transparent_1px),linear-gradient(to_bottom,rgba(44,58,131,0.045)_1px,transparent_1px)] bg-[size:72px_72px]" />
 
-        {/* Soft Ambient Shapes */}
         <div className="absolute -left-40 top-24 h-[420px] w-[420px] rounded-full bg-[#F48220]/10 blur-[110px]" />
 
         <div className="absolute -right-40 bottom-0 h-[500px] w-[500px] rounded-full bg-[#2C3A83]/10 blur-[130px]" />
 
-        {/* Structural Lines */}
         <div className="absolute left-[8%] top-0 h-full w-px bg-[#2C3A83]/5" />
 
         <div className="absolute right-[8%] top-0 h-full w-px bg-[#2C3A83]/5" />
 
         <div className="absolute left-0 top-[27%] h-px w-full bg-[#2C3A83]/5" />
 
-        {/* Large Background Text */}
         <div className="absolute -bottom-14 right-0 select-none text-[150px] font-black uppercase leading-none tracking-[-0.08em] text-[#2C3A83]/[0.035] sm:text-[220px] lg:text-[310px]">
           Promise
         </div>
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className="mb-12 grid gap-7 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -72,11 +66,8 @@ export default function BenefitsSection() {
           </p>
         </div>
 
-        {/* Main Layout */}
         <div className="grid gap-7 lg:grid-cols-[0.78fr_1.22fr] lg:items-start">
-          {/* Left Advisory Panel */}
           <aside className="relative overflow-hidden bg-[#202D72] p-7 text-white shadow-[0_30px_90px_rgba(30,39,91,0.24)] sm:p-9 lg:sticky lg:top-28 lg:p-10">
-            {/* Panel Decoration */}
             <div className="pointer-events-none absolute inset-0">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:54px_54px]" />
 
@@ -90,7 +81,6 @@ export default function BenefitsSection() {
             </div>
 
             <div className="relative z-10">
-              {/* Badge */}
               <div className="inline-flex items-center gap-3 border border-white/15 bg-white/[0.07] px-4 py-2.5">
                 <span className="h-2 w-2 rounded-full bg-[#F48220] shadow-[0_0_0_5px_rgba(244,130,32,0.15)]" />
 
@@ -111,7 +101,6 @@ export default function BenefitsSection() {
                 {content.panelText}
               </p>
 
-              {/* Values */}
               <div className="mt-9 flex flex-wrap gap-2.5 border-y border-white/15 py-5">
                 {["Trust", "Integrity", "Sincerity", "Dedication", "Accountability"].map((value) => (
                   <span
@@ -123,7 +112,6 @@ export default function BenefitsSection() {
                 ))}
               </div>
 
-              {/* Advisory Features */}
               <div className="mt-8 space-y-4">
                 {content.panelPoints.map((item) => (
                   <div
@@ -141,7 +129,6 @@ export default function BenefitsSection() {
                 ))}
               </div>
 
-              {/* CTA */}
               <a
                 href="#contact"
                 className="group mt-9 flex w-full items-center justify-between bg-[#F48220] px-5 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white transition duration-300 hover:bg-white hover:text-[#2C3A83]"
@@ -155,7 +142,6 @@ export default function BenefitsSection() {
             </div>
           </aside>
 
-          {/* Benefits List */}
           <div className="border border-[#2C3A83]/12 border-t-[3px] border-t-[#F48220] bg-white shadow-[0_18px_50px_rgba(27,35,75,0.06)]">
             <div className="divide-y divide-[#2C3A83]/10">
               {benefits.map((benefit, index) => {

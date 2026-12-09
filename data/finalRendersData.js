@@ -95,7 +95,6 @@ export const finalRenderHighlights = [
 ];
 
 export const finalRenderImages = [
-  // On-Site Photography
   createRender(
     "/anondo bhubon site/anondo bhubon site office.jpg",
     "Site Office",
@@ -132,7 +131,6 @@ export const finalRenderImages = [
     "Anondo Bhubon Estate Horizon",
   ),
 
-  // Waterfront, CBD & Commercial Hub
   createRender(
     "/anondo bhubon New/CBD FACILITIES/RIVER SIDE 1x.jpg",
     "Waterfront",
@@ -169,7 +167,6 @@ export const finalRenderImages = [
     "Mega Mall Waterfront View",
   ),
 
-  // University & Education
   createRender(
     "/anondo bhubon New/CBD FACILITIES/UNIVERSITY 3x.jpg",
     "University & Education",
@@ -196,7 +193,6 @@ export const finalRenderImages = [
     "High School Campus & Field",
   ),
 
-  // Premium Plus Enclaves & River View
   createRender(
     "/anondo bhubon New/PREMIUM PLUS/COURTYARD RESIDENCES WATERFRONT STREET.jpg",
     "Premium Plus Sector",
@@ -228,7 +224,6 @@ export const finalRenderImages = [
     "Premium Plus Cricket Stadium",
   ),
 
-  // 20-Bigha Central Sector Amenities
   createRender(
     "/anondo bhubon New/2- 20 BIGHA CENTRAL AMENITIES/FOREST WALK PREMIUM 1  (1)xx.jpg",
     "Forest Walk",
@@ -265,7 +260,6 @@ export const finalRenderImages = [
     "Premium Sector Stadium Complex",
   ),
 
-  // Block Community Gathering & Green Networks
   createRender(
     "/anondo bhubon New/BLOCK- COMMUNITY GATHERING AMENITIES/COMMUNITY PARK WALKWAY.jpg",
     "Parks & Open Spaces",
@@ -302,7 +296,6 @@ export const finalRenderImages = [
     "Community Mosque Canal View",
   ),
 
-  // Sector Masterplan Layouts
   createRender(
     "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE 2 CENTRAL HUB AERIAL.jpg",
     "Masterplan",
@@ -313,11 +306,6 @@ export const finalRenderImages = [
     "Masterplan",
     "Premium Sector Masterplan View",
   ),
-  // createRender(
-  //   "/anondo bhubon New/PREMIUM 1/FOREST WALK TOP.jpg",
-  //   "Masterplan",
-  //   "Forest Walkway Masterplan Layout",
-  // ),
   createRender(
     "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE 1 BLOCK A AERIAL.jpg",
     "Masterplan",
@@ -343,14 +331,4 @@ export const finalRenderImages = [
     "Community & Sports",
     "Exclusive Sector Community Hub, Sports Field & Lake",
   ),
-  // createRender(
-  //   "/anondo bhubon New/EXCLUSIVE/EXCLUSIVE 1 BLOCK D.jpg",
-  //   "Masterplan",
-  //   "Exclusive Sector Block D Plan",
-  // ),
-  // createRender(
-  //   "/anondo bhubon New/PREMIUM 1/PREMIUM 1 CENTER.jpg",
-  //   "Masterplan",
-  //   "Premium Sector Central Plan",
-  // ),
 ];

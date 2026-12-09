@@ -7,7 +7,6 @@ export default function EconomicZonesSection() {
       id="economic-zones"
       className="relative isolate overflow-hidden bg-[#F3F1EC] py-20 sm:py-24 lg:py-32"
     >
-      {/* Architectural Background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(44,58,131,0.045)_1px,transparent_1px),linear-gradient(to_bottom,rgba(44,58,131,0.045)_1px,transparent_1px)] bg-[size:72px_72px]" />
 
@@ -25,7 +24,6 @@ export default function EconomicZonesSection() {
       </div>
 
       <div className="site-shell relative z-10">
-        {/* Section Header */}
         <div className="mb-12 grid gap-7 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -46,9 +44,7 @@ export default function EconomicZonesSection() {
           </p>
         </div>
 
-        {/* Main Layout */}
         <div className="grid gap-7 lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch">
-          {/* Main Feature Card */}
           <article className="group relative min-h-[610px] overflow-hidden bg-[#202D72] shadow-[0_32px_90px_rgba(28,36,82,0.24)]">
             <Image
               src="/anondo bhubon New/CBD FACILITIES/MEGA MALL 6x.jpg"
@@ -59,12 +55,10 @@ export default function EconomicZonesSection() {
               className="object-cover transition duration-1000 group-hover:scale-[1.035]"
             />
 
-            {/* Image Overlay */}
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(15,23,60,0.1)_0%,rgba(15,23,60,0.38)_42%,rgba(15,23,60,0.97)_100%)]" />
 
             <div className="absolute inset-0 bg-[#2C3A83]/10 mix-blend-multiply" />
 
-            {/* Top Badge */}
             <div className="absolute left-6 top-6 z-10 sm:left-8 sm:top-8">
               <div className="inline-flex items-center gap-3 border border-white/20 bg-[#17203A]/35 px-4 py-2.5 backdrop-blur-md">
                 <span className="h-2 w-2 rounded-full bg-[#F48220] shadow-[0_0_0_5px_rgba(244,130,32,0.16)]" />
@@ -75,12 +69,10 @@ export default function EconomicZonesSection() {
               </div>
             </div>
 
-            {/* Large Number */}
             <span className="absolute right-6 top-5 z-10 text-5xl font-semibold tracking-[-0.06em] text-white/20 sm:right-8 sm:top-7 sm:text-6xl">
               01
             </span>
 
-            {/* Bottom Content */}
             <div className="absolute inset-x-0 bottom-0 z-10 p-6 sm:p-8 lg:p-10">
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#F7A55A]">
                 {content.featureKicker}
@@ -94,7 +86,6 @@ export default function EconomicZonesSection() {
                 {content.featureText}
               </p>
 
-              {/* Feature Footer */}
               <div className="mt-8 grid border-y border-white/15 sm:grid-cols-3">
                 <div className="py-4 sm:pr-5">
                   <p className="text-lg font-semibold text-white">{content.featureHighlights[0].top}</p>
@@ -123,7 +114,6 @@ export default function EconomicZonesSection() {
             </div>
           </article>
 
-          {/* Investment Path Cards */}
           <div className="grid gap-6">
             {economyItems.map((item, index) => (
               <article

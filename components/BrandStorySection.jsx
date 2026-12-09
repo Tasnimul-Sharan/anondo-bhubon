@@ -7,10 +7,6 @@ import { ANIMATIONS_ENABLED, useNoMotion } from "@/Hooks/useNoMotion";
 import brandStory from "@/data/brandStoryData.json";
 import { finalRenderAssets } from "@/data/finalRendersData";
 
-// Visual only: one render per chapter, in the same order as brandStory.sections.
-// `ratio` is the frame's width/height. Parallax overscan crops the image vertically,
-// so it is switched off for the masterplan to keep the whole plan visible.
-// `mobileRatio` makes the frame taller on phones; `position` keeps the focal point in view.
 const chapterImages = [
   { src: finalRenderAssets.forestWalk, ratio: 1.6, mobileRatio: 1.2, parallax: true },
   { src: finalRenderAssets.masterplan, ratio: 2.14, mobileRatio: 1.3, parallax: false, position: "70% 50%" },
@@ -22,7 +18,6 @@ const chapterImages = [
 
 const ease = [0.22, 1, 0.36, 1];
 
-// Motion owns text, rules, hero entrance and the progress bar.
 function Reveal({ children, className = "", delay = 0, as = "div", ...rest }) {
   const reduce = useNoMotion();
   const Tag = motion[as];
@@ -92,7 +87,6 @@ export default function BrandStorySection() {
   const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 28, mass: 0.3 });
   const [signatory, ...signatoryRoles] = closing[3].split("\n");
 
-  // GSAP owns the images: clip-path reveal, parallax, offset frame and hero background.
   useEffect(() => {
     if (!ANIMATIONS_ENABLED) return;
     let cancelled = false;
@@ -180,7 +174,6 @@ export default function BrandStorySection() {
         });
         ScrollTrigger.refresh();
       } catch {
-        // Animation chunks are optional; the images stay visible if loading fails.
         media?.revert();
       }
     }
@@ -202,7 +195,6 @@ export default function BrandStorySection() {
         />
       )}
 
-      {/* Hero */}
       <header data-hero className="relative isolate overflow-hidden bg-[#0B1330] text-white">
         <div data-hero-bg aria-hidden="true" className="absolute inset-x-0 -inset-y-[12%] -z-10">
           <Image
@@ -248,7 +240,6 @@ export default function BrandStorySection() {
         </div>
       </header>
 
-      {/* Chapters: title, large full-width image, then the text */}
       {sections.map((section, index) => {
         const flip = index % 2 === 1;
         const image = chapterImages[index];
@@ -323,7 +314,6 @@ export default function BrandStorySection() {
         );
       })}
 
-      {/* Closing */}
       <footer className="relative isolate overflow-hidden bg-[#0B1330] py-20 text-white sm:py-24 lg:py-32">
         <Image
           src={finalRenderAssets.forestWalkAlternate}

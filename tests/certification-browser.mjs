@@ -50,7 +50,6 @@ try {
     assert.equal(response.status(), 308, `Permanent redirect for ${path}`);
     assert.equal(response.headers().location, path.replace("/notice", "/certification"));
   }
-  // Existing original-document links must not be captured by the route redirects.
   for (const image of noticeData.flatMap((item) => item.images)) {
     const response = await page.request.get(`${base}${encodeURI(image)}`, { maxRedirects: 0 });
     assert.equal(response.status(), 200);

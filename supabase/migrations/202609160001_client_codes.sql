@@ -1,4 +1,3 @@
--- Run after 202609150001_owner_portal.sql, including for existing installations.
 begin;
 
 alter table public.portal_clients add column client_code text;
@@ -18,7 +17,6 @@ begin
     return NEW;
   end if;
 
-  -- Serialize manual and automatic allocations; the unique constraint is final enforcement.
   perform pg_catalog.pg_advisory_xact_lock(20260916, 1);
   NEW.client_code := nullif(upper(btrim(NEW.client_code)), '');
   if NEW.client_code is null then

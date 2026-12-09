@@ -11,7 +11,6 @@ export default function ResidencesSection() {
       id="residences"
       className="relative isolate overflow-hidden bg-[#F4F2ED] py-20 text-[#1F2937] sm:py-24 lg:py-32"
     >
-      {/* Premium Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#F8F6F1_0%,#FFFFFF_48%,#EEF0F7_100%)]" />
 
@@ -19,7 +18,6 @@ export default function ResidencesSection() {
 
         <div className="absolute -right-36 bottom-0 h-[500px] w-[500px] rounded-full bg-[#2C3A83]/10 blur-[135px]" />
 
-        {/* Architectural Shapes */}
         <div className="absolute -right-40 top-14 h-[440px] w-[440px] rounded-full border border-[#2C3A83]/[0.06]" />
 
         <div className="absolute -right-20 top-32 h-[300px] w-[300px] rounded-full border border-[#2C3A83]/[0.07]" />
@@ -34,7 +32,6 @@ export default function ResidencesSection() {
       </div>
 
       <div className="site-shell relative z-10">
-        {/* Section Header */}
         <div className="mb-12 grid gap-7 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -55,7 +52,6 @@ export default function ResidencesSection() {
           </p>
         </div>
 
-        {/* Residence Grid */}
         <div className="grid gap-6 lg:grid-cols-2">
           {residences.map((home, index) => {
             const isFeatured = index === 2;
@@ -68,9 +64,7 @@ export default function ResidencesSection() {
                 }`}
               >
                 {isFeatured ? (
-                  /* Featured Third Residence */
                   <div className="flex h-full flex-col">
-                    {/* Featured Image */}
                     <div className="relative h-[380px] overflow-hidden bg-[#E8EAF1] sm:h-[480px] lg:h-[560px]">
                       <Image
                         src={home.image}
@@ -83,12 +77,10 @@ export default function ResidencesSection() {
 
                       <div className="absolute inset-0 bg-gradient-to-t from-[#17203A]/55 via-transparent to-transparent" />
 
-                      {/* Number */}
                       <div className="absolute left-6 top-6 flex h-12 w-12 items-center justify-center bg-[#202D72] text-sm font-bold text-white shadow-[0_12px_30px_rgba(22,31,77,0.3)] transition duration-300 group-hover:bg-[#F48220] sm:left-8 sm:top-8">
                         {String(index + 1).padStart(2, "0")}
                       </div>
 
-                      {/* Category */}
                       <div className="absolute bottom-6 left-6 sm:bottom-8 sm:left-8">
                         <p className="border border-white/20 bg-white/90 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.22em] text-[#2C3A83] backdrop-blur-md">
                           {home.tag}
@@ -96,9 +88,7 @@ export default function ResidencesSection() {
                       </div>
                     </div>
 
-                    {/* Featured Content */}
                     <div className="relative overflow-hidden bg-[#202D72] p-7 text-white sm:p-10 lg:p-12">
-                      {/* Background Decoration */}
                       <div className="pointer-events-none absolute inset-0">
                         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:54px_54px]" />
 
@@ -131,7 +121,6 @@ export default function ResidencesSection() {
                             </p>
                           </div>
 
-                          {/* Highlights */}
                           <div className="grid min-w-full grid-cols-2 border-y border-white/15 lg:min-w-[360px]">
                             <div className="border-r border-white/15 py-5 pr-5">
                               <p className="text-xl font-semibold text-white">
@@ -155,7 +144,6 @@ export default function ResidencesSection() {
                           </div>
                         </div>
 
-                        {/* Footer */}
                         <div className="mt-9 flex items-center justify-between border-t border-white/15 pt-6">
                           <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/45">
                             Residential Collection
@@ -173,9 +161,7 @@ export default function ResidencesSection() {
                     </div>
                   </div>
                 ) : (
-                  /* Standard Residence Cards */
                   <div className="flex h-full flex-col">
-                    {/* Image */}
                     <div className="relative aspect-[16/10] overflow-hidden bg-[#E8EAF1]">
                       <Image
                         src={home.image}
@@ -199,7 +185,6 @@ export default function ResidencesSection() {
                       </div>
                     </div>
 
-                    {/* Content */}
                     <div className="relative flex flex-1 flex-col p-6 sm:p-7">
                       <span className="pointer-events-none absolute -bottom-4 -right-1 select-none text-[100px] font-black leading-none tracking-[-0.08em] text-[#2C3A83]/[0.035]">
                         {String(index + 1).padStart(2, "0")}
@@ -242,7 +227,6 @@ export default function ResidencesSection() {
           })}
         </div>
 
-        {/* Closing Statement */}
         <div className="relative mt-10 overflow-hidden border border-[#2C3A83]/10 bg-white shadow-[0_14px_45px_rgba(27,35,75,0.07)]">
           <span
             aria-hidden="true"

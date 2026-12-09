@@ -16,8 +16,6 @@ import {
 import { ANIMATIONS_ENABLED, useNoMotion } from "@/Hooks/useNoMotion";
 import { finalRenderAssets } from "@/data/finalRendersData";
 
-// Visual gallery mapping for sub-sections inside Master Plan documents.
-// Keyed by subheading prefix so additional folders can be plugged in seamlessly.
 const SUBGROUP_GALLERIES = {
   "Premium Plus": {
     eyebrow: "Premium Plus Sector",
@@ -240,9 +238,6 @@ const SUBGROUP_CARD_IMAGES = {
   },
 };
 
-// Visual only (no words): full-width image bands placed between chapters, per page.
-// `ratio` is the desktop width/height, `mobileRatio` the phone one. Parallax overscan
-// crops vertically, so plans/maps keep `parallax: false` to stay fully visible.
 const band = (src, ratio = 1.6, extra = {}) => ({ src, ratio, mobileRatio: 1.2, parallax: true, ...extra });
 const pageBands = {
   "residential-development": [
@@ -471,7 +466,6 @@ function SourceText({ block, as: Tag = "p", className = "", ...props }) {
   );
 }
 
-// Motion owns text, rules, hero entrance, badges and the progress bar.
 function Reveal({ children, className = "", delay = 0, as = "div", ...rest }) {
   const reduce = useNoMotion();
   const Tag = motion[as];
@@ -503,7 +497,6 @@ function Rule({ light = false }) {
   );
 }
 
-// GSAP owns every [data-plan-reveal] element, so Motion never touches the same node.
 function Paragraph({ block, reveal = true }) {
   return (
     <SourceText
@@ -553,22 +546,18 @@ function ListBlock({ blocks, reveal = true }) {
   );
 }
 
-// Compute responsive column span for a large 2-column gallery grid so every row is full and balanced.
 function getLargeGridSpanClass(index, total) {
-  // When there is an odd number of cards, the last card spans all 2 columns as a panoramic banner.
   if (total % 2 === 1 && index === total - 1) {
     return "md:col-span-2";
   }
   return "";
 }
 
-// Subheading + the blocks that follow it become one card; DOM order is unchanged.
 function SubGroup({ heading, blocks, onOpenLightbox }) {
   const gallery = heading.gallery || getSubgroupGallery(heading.text);
   const images = gallery?.images || [];
   const cardImage = SUBGROUP_CARD_IMAGES[heading.text];
 
-  // Villa districts: large editorial split card (big image + text), alternating sides.
   if (cardImage && images.length === 0) {
     const imageRight = cardImage.badge === "02";
     return (
@@ -670,13 +659,10 @@ function SubGroup({ heading, blocks, onOpenLightbox }) {
       data-plan-reveal
       className="overflow-hidden border border-primary/12 bg-white shadow-[0_24px_70px_rgba(27,35,75,0.10)]"
     >
-      {/* Top Accent Bar */}
       <div className="h-1.5 w-full bg-[linear-gradient(90deg,#202D72_0%,#2C3A83_55%,#F48220_100%)]" />
 
       <div className="p-6 sm:p-8 lg:p-10 xl:p-12">
-        {/* Top Row: Editorial Content + Sector Masterplan Map(s) / Featured Render */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-stretch lg:gap-10">
-          {/* Left Column: Sector Story */}
           <div className="flex flex-col justify-between lg:col-span-5">
             <div>
               <div className="flex items-center gap-3">
@@ -722,7 +708,6 @@ function SubGroup({ heading, blocks, onOpenLightbox }) {
             </div>
           </div>
 
-          {/* Right Column: Sector Masterplan Map(s) or Featured Visual */}
           <div className="lg:col-span-7">
             <div
               className={`grid h-full gap-5 ${
@@ -772,12 +757,10 @@ function SubGroup({ heading, blocks, onOpenLightbox }) {
                       />
                     )}
 
-                    {/* Top-left Number Badge */}
                     <div className="absolute left-4 top-4 flex h-11 w-11 items-center justify-center bg-[#202D72] text-xs font-bold text-white shadow-[0_10px_25px_rgba(22,31,77,0.28)] transition duration-300 group-hover:bg-secondary sm:left-5 sm:top-5 sm:h-12 sm:w-12 sm:text-sm">
                       {String(topImg.originalIndex + 1).padStart(2, "0")}
                     </div>
 
-                    {/* Top-right Maximize Button */}
                     <div className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center border border-primary/15 bg-white/95 text-lg text-[#202D72] shadow-sm backdrop-blur-md transition duration-300 group-hover:bg-secondary group-hover:text-white sm:right-5 sm:top-5 sm:h-12 sm:w-12 sm:text-xl">
                       <FiMaximize2 />
                     </div>
@@ -803,7 +786,6 @@ function SubGroup({ heading, blocks, onOpenLightbox }) {
           </div>
         </div>
 
-        {/* Bottom Large 2-Column Gallery Grid for Remaining Images */}
         {remainingImages.length > 0 && (
           <div className="mt-10 border-t border-primary/10 pt-9 sm:mt-12 sm:pt-11">
             <div className="mb-7 flex items-center gap-3">
@@ -863,17 +845,14 @@ function SubGroup({ heading, blocks, onOpenLightbox }) {
                           className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,19,48,0.01)_35%,rgba(11,19,48,0.16)_65%,rgba(11,19,48,0.88)_100%)]"
                         />
 
-                        {/* Number Badge */}
                         <div className="absolute left-5 top-5 flex h-11 w-11 items-center justify-center bg-[#202D72] text-xs font-bold text-white shadow-[0_10px_25px_rgba(22,31,77,0.28)] transition duration-300 group-hover:bg-secondary sm:h-12 sm:w-12 sm:text-sm">
                           {String(actualIndex + 1).padStart(2, "0")}
                         </div>
 
-                        {/* Expand Icon */}
                         <div className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center border border-white/20 bg-white/90 text-lg text-[#202D72] backdrop-blur-md transition duration-300 group-hover:bg-secondary group-hover:text-white sm:h-12 sm:w-12 sm:text-xl">
                           <FiMaximize2 />
                         </div>
 
-                        {/* Caption */}
                         <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
                           <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F7A55A] sm:text-[11px]">
                             {image.label}
@@ -962,7 +941,6 @@ function DocumentBlocks({
     }
   }
 
-  // Group consecutive no-gallery subgroups into a 2-column grid when inside a full-width gallery chapter.
   const renderedGroups = [];
   for (const item of items) {
     if (
@@ -1178,7 +1156,6 @@ function LightboxPreview({ images, index, reduce }) {
 
   return (
     <div className="absolute inset-0" aria-busy={!ready && !failed}>
-      {/* Keep decoded slides mounted until close; preload only adjacent new slides. */}
       {images.filter((item) => mountedSources.has(item.src)).map((item) => {
         const visible = item.src === presentation.current;
         const previous = item.src === presentation.previous;
@@ -1312,7 +1289,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
   const title = introduction.find((b) => b.kind === "title");
   const leads = introduction.filter((b) => b.kind !== "title" && !eyebrows.includes(b));
 
-  // GSAP owns images (clip-path reveal, parallax, outline), hero parallax and the staggered content.
   useEffect(() => {
     if (!ANIMATIONS_ENABLED) return;
     let cancelled = false;
@@ -1341,7 +1317,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
             },
           );
 
-          // Elements already on screen (including restored scroll positions) stay still.
           root.querySelectorAll("[data-plan-reveal]").forEach((el) => {
             if (el.parentElement?.closest("[data-plan-reveal]")) return;
             if (el.getBoundingClientRect().top < window.innerHeight * 0.9) return;
@@ -1414,7 +1389,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
         });
         ScrollTrigger.refresh();
       } catch {
-        // Animation chunks are optional; the complete document stays visible if they fail.
         media?.revert();
       }
     }
@@ -1440,7 +1414,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
         />
       )}
 
-      {/* Hero */}
       <header data-hero className="relative isolate overflow-hidden bg-[#0B1330] text-white">
         <div data-hero-bg aria-hidden="true" className="absolute inset-x-0 -inset-y-[12%] -z-10">
           <Image src={heroImage} alt="" fill priority quality={80} sizes="100vw" className="object-cover object-center" />
@@ -1488,7 +1461,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
         </div>
       </header>
 
-      {/* Chapters */}
       {sections.map((section, sectionIndex) => {
         const flip = sectionIndex % 2 === 1;
         const sectionBands = bands.filter(
@@ -1594,7 +1566,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
         );
       })}
 
-      {/* Lightbox Modal for Subgroup Galleries */}
       {lightbox && activeLightboxImage && (
         <div
           className="fixed inset-0 z-[9999] flex items-center justify-center bg-[#0B1330]/95 p-4 backdrop-blur-md sm:p-6"
@@ -1607,7 +1578,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
             className="relative w-full max-w-7xl"
             onClick={(event) => event.stopPropagation()}
           >
-            {/* Modal Header */}
             <div className="mb-4 flex items-center justify-between gap-4">
               <div className="min-w-0">
                 <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F7A55A]">
@@ -1628,7 +1598,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
               </button>
             </div>
 
-            {/* Main Preview Image */}
             <div className="relative h-[60vh] overflow-hidden border border-white/10 bg-black/30 shadow-[0_35px_100px_rgba(0,0,0,0.45)] sm:h-[70vh]">
               <LightboxPreview
                 key={lightbox.groupTitle}
@@ -1660,7 +1629,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
               )}
             </div>
 
-            {/* Modal Footer with Thumbnails & Controls */}
             <div className="mt-4 flex flex-col gap-4 border border-white/10 bg-white/[0.06] p-4 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center gap-4">
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center bg-secondary text-xs font-bold text-white">
@@ -1677,7 +1645,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
                 </div>
               </div>
 
-              {/* Thumbnail Strip */}
               <div className="flex items-center gap-2 overflow-x-auto py-1">
                 {lightbox.images.map((thumb, idx) => (
                   <button
@@ -1730,7 +1697,6 @@ export default function MasterplanDocumentSection({ documentContent, slug }) {
         </div>
       )}
 
-      {/* Closing */}
       {closing.length > 0 && (
         <footer className="relative isolate overflow-hidden bg-[#0B1330] py-20 text-white sm:py-24 lg:py-32">
           <Image src={heroImage} alt="" fill sizes="100vw" className="-z-10 object-cover object-center opacity-25" />

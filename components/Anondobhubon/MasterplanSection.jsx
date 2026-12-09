@@ -12,7 +12,6 @@ export default function MasterplanSection() {
       id="masterplan"
       className="relative isolate overflow-hidden bg-[#F4F2ED] py-20 sm:py-24 lg:py-32"
     >
-      {/* Premium Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#F8F6F1_0%,#FFFFFF_48%,#EEF0F7_100%)]" />
 
@@ -32,7 +31,6 @@ export default function MasterplanSection() {
       </div>
 
       <div className="site-shell relative z-10">
-        {/* Section Header */}
         <div className="mb-12 grid gap-8 lg:mb-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -53,9 +51,7 @@ export default function MasterplanSection() {
           </p>
         </div>
 
-        {/* Featured Masterplan */}
         <article className="overflow-hidden border border-[#2C3A83]/10 bg-white shadow-[0_28px_80px_rgba(27,35,75,0.12)]">
-          {/* Image Area */}
           <div className="relative min-h-[420px] overflow-hidden bg-[#F5F6F9] sm:min-h-[560px] lg:min-h-[680px]">
             <Image
               src={featuredPlan.image}
@@ -66,7 +62,6 @@ export default function MasterplanSection() {
               className="object-contain p-4 transition duration-700 hover:scale-[1.015] sm:p-7 lg:p-10"
             />
 
-            {/* Top Label */}
             <div className="absolute left-5 top-5 border border-[#2C3A83]/10 bg-white/95 px-4 py-3 shadow-sm backdrop-blur-md sm:left-7 sm:top-7">
               <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F48220]">
                 {content.featuredLabel}
@@ -77,13 +72,11 @@ export default function MasterplanSection() {
               </p>
             </div>
 
-            {/* Number */}
             <div className="absolute right-5 top-5 flex h-12 w-12 items-center justify-center bg-[#202D72] text-sm font-bold text-white shadow-[0_10px_25px_rgba(22,31,77,0.25)] sm:right-7 sm:top-7">
               01
             </div>
           </div>
 
-          {/* Featured Content */}
           <div className="grid border-t border-[#2C3A83]/10 lg:grid-cols-[1.25fr_0.75fr]">
             <div className="p-6 sm:p-8 lg:p-10">
               <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F48220]">
@@ -99,31 +92,9 @@ export default function MasterplanSection() {
               </p>
             </div>
 
-            {/* Planning Stats */}
-            {/* <div className="grid border-t border-[#2C3A83]/10 bg-[#202D72] text-white sm:grid-cols-3 lg:grid-cols-1 lg:border-l lg:border-t-0">
-              {planningStats.map((stat, index) => (
-                <div
-                  key={stat.label}
-                  className={`p-6 sm:p-7 ${
-                    index !== planningStats.length - 1
-                      ? "border-b border-white/15 sm:border-b-0 sm:border-r lg:border-b lg:border-r-0"
-                      : ""
-                  }`}
-                >
-                  <p className="text-3xl font-semibold tracking-[-0.04em] text-white">
-                    {stat.value}
-                  </p>
-
-                  <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/45">
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </div> */}
           </div>
         </article>
 
-        {/* Planning Layers Header */}
         <div className="mb-7 mt-14 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F48220]">
@@ -140,7 +111,6 @@ export default function MasterplanSection() {
           </p>
         </div>
 
-        {/* Other Plans */}
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
           {otherPlans.map((item, index) => {
             const isWide = index < 2;
@@ -154,7 +124,6 @@ export default function MasterplanSection() {
                     : "md:col-span-1 lg:col-span-2"
                 }`}
               >
-                {/* Image */}
                 <div className="relative aspect-[16/10] overflow-hidden border-b border-[#2C3A83]/10 bg-[#F5F6F9]">
                   <Image
                     src={item.image}
@@ -173,7 +142,6 @@ export default function MasterplanSection() {
                   </div>
                 </div>
 
-                {/* Content */}
                 <div className="relative flex flex-1 flex-col p-6">
                   <span className="pointer-events-none absolute -bottom-3 -right-1 select-none text-[90px] font-black leading-none tracking-[-0.08em] text-[#2C3A83]/[0.035]">
                     {String(index + 2).padStart(2, "0")}

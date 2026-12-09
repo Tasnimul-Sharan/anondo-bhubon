@@ -44,7 +44,6 @@ function SourceText({ block, as: Tag = "p", className = "", ...props }) {
   );
 }
 
-// Motion owns headings, rules, badges, hero entrance, closing text and the top progress bar.
 function Reveal({ children, className = "", delay = 0, as = "div", ...rest }) {
   const reduce = useNoMotion();
   const Tag = motion[as];
@@ -193,7 +192,6 @@ function ImageBand({ item, flip = false }) {
   );
 }
 
-// GSAP owns every [data-lifestyle-reveal] node so Motion never touches the same element.
 function DocumentBlocks({ blocks }) {
   const groups = [];
   let seenLead = false;
@@ -468,7 +466,6 @@ export default function LifestyleDocumentSection({ documentContent, slug }) {
   const title = introduction.find((b) => b.kind === "title");
   const leads = introduction.filter((b) => b.kind === "lead");
 
-  // GSAP owns hero parallax, image clip-path reveals, image inner parallax, outlines and body reveals.
   useEffect(() => {
     if (!ANIMATIONS_ENABLED) return;
     let cancelled = false;
@@ -625,7 +622,6 @@ export default function LifestyleDocumentSection({ documentContent, slug }) {
         />
       )}
 
-      {/* Hero */}
       <header
         data-hero
         className="relative isolate overflow-hidden bg-[#0B1330] text-white"
@@ -694,7 +690,6 @@ export default function LifestyleDocumentSection({ documentContent, slug }) {
         </div>
       </header>
 
-      {/* Sections */}
       {sections.map((section, sectionIndex) => {
         const flip = sectionIndex % 2 === 1;
         const badgeLabel = section.heading?.badge || section.badge;
@@ -795,7 +790,6 @@ export default function LifestyleDocumentSection({ documentContent, slug }) {
         );
       })}
 
-      {/* Closing */}
       {closing.length > 0 && (
         <footer className="relative isolate overflow-hidden bg-[#0B1330] py-20 text-white sm:py-24 lg:py-32">
           <Image

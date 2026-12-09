@@ -6,7 +6,6 @@ export default function TimelineSection() {
       id="timeline"
       className="relative isolate overflow-hidden bg-[#F4F2ED] py-20 sm:py-24 lg:py-32"
     >
-      {/* Premium Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#F8F6F1_0%,#FFFFFF_50%,#EEF0F7_100%)]" />
 
@@ -24,7 +23,6 @@ export default function TimelineSection() {
       </div>
 
       <div className="site-shell relative z-10">
-        {/* Section Header */}
         <div className="mb-14 grid gap-8 lg:mb-20 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div className="max-w-4xl">
             <div className="flex items-center gap-4">
@@ -45,7 +43,6 @@ export default function TimelineSection() {
           </p>
         </div>
 
-        {/* Legacy Columns */}
         <div className="border border-[#2C3A83]/12 border-t-[3px] border-t-[#F48220] bg-white shadow-[0_18px_50px_rgba(27,35,75,0.06)]">
           <div className="divide-y divide-[#2C3A83]/10 md:grid md:grid-cols-2 md:divide-y-0 lg:grid-cols-4 lg:divide-x">
             {legacyItems.map((item, index) => (
@@ -83,7 +80,6 @@ export default function TimelineSection() {
           </div>
         </div>
 
-        {/* Closing Statement */}
         <div className="mt-10 flex flex-col gap-5 border border-[#2C3A83]/10 bg-[#202D72] p-6 text-white shadow-[0_20px_60px_rgba(30,39,91,0.18)] sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F7A55A]">
